@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zorvia | Decision-Driven Career Operating System</title>
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  max-width: 700px;
+}
+
+.btn-primary {
+  background: #1A73E8;
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.btn-secondary {
+  border: 1px solid #1A73E8;
+  color: #1A73E8;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.hero {
+  padding-top: 120px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.feature-box {
+  border: 1px solid #f0f0f0;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.dark-section {
+  background: #111111;
+  color: white;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Stop Applying Blindly.</h1>
+  <p>Zorvia evaluates whether a job is worth applying to before you invest time — so you make strategic career decisions, not emotional ones.</p>
+  <p><strong>Built for international STEM and MBA candidates navigating competitive hiring and visa constraints.</strong></p>
+  <a href="#" class="btn-primary">Evaluate a Job Free</a>
+  <a href="#" class="btn-secondary">Watch 90-Second Demo</a>
+</section>
+
+<!-- PROBLEM SECTION -->
+<section>
+  <h2>Job Searching Is Not Hard. It Is Chaotic.</h2>
+  <p>Reading vague descriptions. Guessing if you qualify. Applying without sponsor clarity. Tracking jobs in spreadsheets. Rewriting resumes repeatedly.</p>
+  <p><strong>Most candidates react. Strategic candidates evaluate first.</strong></p>
+</section>
+
+<!-- POSITIONING SECTION -->
+<section>
+  <h2>Not Every Job Deserves Your Application.</h2>
+  <p>Paste a job link. Receive structured evaluation. Decide strategically.</p>
+</section>
+
+<!-- DECISION ENGINE SECTION -->
+<section>
+  <h2>The Decision Intelligence Engine</h2>
+  <div class="features-grid">
+    <div class="feature-box">
+      <h3>Career Trajectory Alignment</h3>
+      <p>Does this role logically fit your progression?</p>
+    </div>
+    <div class="feature-box">
+      <h3>Experience Fit</h3>
+      <p>Are you aligned with seniority expectations?</p>
+    </div>
+    <div class="feature-box">
+      <h3>Visa & SOC Alignment</h3>
+      <p>Does the role meet STEM OPT and sponsorship realities?</p>
+    </div>
+    <div class="feature-box">
+      <h3>Title Consistency Check</h3>
+      <p>Is the role truly strategic or operational in disguise?</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXECUTION SECTION -->
+<section>
+  <h2>From Decision to Execution</h2>
+  <div class="features-grid">
+    <div class="feature-box">
+      <h3>Career CRM</h3>
+      <p>Structured networking with referral tracking and follow-up intelligence.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Visual Job Pipeline</h3>
+      <p>Kanban workflow that shows exactly where every application stands.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Resume Intelligence</h3>
+      <p>Upload once. Tailor intelligently. Store versions automatically.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Interview Practice AI</h3>
+      <p>Video-based mock interviews with structured performance feedback.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT IS FOR -->
+<section>
+  <h2>Designed for Serious Candidates</h2>
+  <p>International STEM students. MBA candidates. Early-career professionals. Career switchers.</p>
+  <p><strong>If your visa status, trajectory, and time matter — Zorvia matters.</strong></p>
+</section>
+
+<!-- DIFFERENTIATION SECTION -->
+<section>
+  <h2>Most Platforms Help You Apply. Zorvia Helps You Decide.</h2>
+  <p>Not a job board. Not just a resume builder. Not a chatbot. A structured decision system.</p>
+</section>
+
+<!-- FINAL CTA -->
+<section class="dark-section">
+  <h2>Stop Guessing. Start Deciding.</h2>
+  <p>Your career deserves structure.</p>
+  <a href="#" class="btn-primary">Create Your Account</a>
+</section>
+
+</body>
+</html>
